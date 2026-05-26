@@ -66,7 +66,7 @@ Columns include:
 
 ## Dashboard Screenshot
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ---
 
